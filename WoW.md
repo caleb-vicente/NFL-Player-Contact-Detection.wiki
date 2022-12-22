@@ -7,9 +7,6 @@
 	- Create script and activate set_as_utility_scritp
 	- In the notebook activate the utiliti script
 * Notebooks
-
-        * Create tags in notebook
-
-        * Add if is dev or pro
-
-        * Add commit when submitting
+> * Create tags in notebook
+> * Add if is dev or pro
+> * Add commit when submitting
