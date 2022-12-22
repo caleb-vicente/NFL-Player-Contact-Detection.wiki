@@ -5,4 +5,5 @@
 * [Resources](https://github.com/caleb-vicente/NFL-Player-Contact-Detection/wiki/Resources)
 * [WoW](https://github.com/caleb-vicente/NFL-Player-Contact-Detection/wiki/WoW)
 * [Models](github.com/caleb-vicente/NFL-Player-Contact-Detection/wiki/Models)
+* [Ideas](https://github.com/caleb-vicente/NFL-Player-Contact-Detection/wiki/Questions-Ideas)
 
