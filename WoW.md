@@ -6,7 +6,10 @@
 - Import info from one notebook to another: https://www.kaggle.com/getting-started/93133	
 	- Create script and activate set_as_utility_scritp
 	- In the notebook activate the utiliti script
-- Notebooks
-        - Create tags in notebooks
-        - Add if is dev or pro
-        - Add commit when submitting
+* Notebooks
+
+        * Create tags in notebook
+
+        * Add if is dev or pro
+
+        * Add commit when submitting
