@@ -6,6 +6,7 @@
 > * H20.ai: https://docs.h2o.ai/h2o/latest-stable/h2o-docs/downloading.html
 
 # Papers  (key word: event detection)
+* [Video Event Detection with location](https://arxiv.org/pdf/2108.02356.pdf)
 * [Event Recognition Fine Tunning](https://www.researchgate.net/publication/320123579_Event_Recognition_on_Images_by_Fine-Tuning_of_Deep_Neural_Networks/link/5a85e6c1a6fdcc6b1a365ac0/download)
 * [Devnet](https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Gan_DevNet_A_Deep_2015_CVPR_paper.pdf)
 * [Abnormal event detection](https://arxiv.org/pdf/1701.01546v1.pdf)
