@@ -16,3 +16,4 @@
 # Blogs
 * [Anomaly Detection LSTM/Convolutional Autoencoder](https://towardsdatascience.com/prototyping-an-anomaly-detection-system-for-videos-step-by-step-using-lstm-convolutional-4e06b7dcdd29) --> Detect one anomaly per frame only.
 * [Image classification Kaggle](https://www.kaggle.com/code/kasana/image-classification-using-keras-cnn)
+* [Summary Object Detection Video (Different techniques)](https://towardsdatascience.com/ug-vod-the-ultimate-guide-to-video-object-detection-816a76073aef)
