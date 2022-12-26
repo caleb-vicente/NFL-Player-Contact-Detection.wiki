@@ -11,5 +11,5 @@
 * [Abnormal event detection](https://arxiv.org/pdf/1701.01546v1.pdf)
 
 # Blogs
-* [Anomaly Detection LSTM/Convolutional Autoencoder](https://towardsdatascience.com/prototyping-an-anomaly-detection-system-for-videos-step-by-step-using-lstm-convolutional-4e06b7dcdd29)
+* [Anomaly Detection LSTM/Convolutional Autoencoder](https://towardsdatascience.com/prototyping-an-anomaly-detection-system-for-videos-step-by-step-using-lstm-convolutional-4e06b7dcdd29) --> Detect one anomaly per frame only.
 * [Image classification Kaggle](https://www.kaggle.com/code/kasana/image-classification-using-keras-cnn)
